@@ -1,0 +1,13 @@
+Unidecode
+certifi
+elasticsearch
+geopy
+haversine
+mysql-connector-python
+pandas
+pika
+pymongo
+python-dotenv
+python-logging-loki
+requests
+scipy

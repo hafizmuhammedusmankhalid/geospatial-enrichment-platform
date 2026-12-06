@@ -1,0 +1,359 @@
+{
+    "279": {
+        "original_name": "Lake view",
+        "category": "Interests",
+        "priority": 2,
+        "priority_vr": 2,
+        "status": false
+    },
+    "380": {
+        "original_name": "Lake view",
+        "category": "Interests",
+        "priority": 2,
+        "priority_vr": 2,
+        "status": false
+    },
+    "281": {
+        "original_name": "Mountain view",
+        "category": "Interests",
+        "priority": 3,
+        "priority_vr": 3,
+        "status": false
+    },
+    "379": {
+        "original_name": "Mountain view",
+        "category": "Interests",
+        "priority": 3,
+        "priority_vr": 3,
+        "status": false
+    },
+    "283": {
+        "original_name": "River view",
+        "category": "Interests",
+        "priority": 4,
+        "priority_vr": 4,
+        "status": false
+    },
+    "378": {
+        "original_name": "River view",
+        "category": "Interests",
+        "priority": 4,
+        "priority_vr": 4,
+        "status": false
+    },
+    "97": {
+        "original_name": "Ski access",
+        "category": "Interests",
+        "priority": 5,
+        "priority_vr": 9,
+        "status": false
+    },
+    "127": {
+        "original_name": "Private beach",
+        "category": "Interests",
+        "priority": 7,
+        "priority_vr": 6,
+        "status": false
+    },
+    "111": {
+        "original_name": "Golf course",
+        "category": "Entertainment",
+        "priority": 8,
+        "priority_vr": 23,
+        "status": true
+    },
+    "123": {
+        "original_name": "Diving",
+        "category": "Interests",
+        "priority": 11,
+        "priority_vr": 14,
+        "status": true
+    },
+    "106": {
+        "original_name": "Tennis",
+        "category": "Interests",
+        "priority": 12,
+        "priority_vr": 12,
+        "status": true
+    },
+    "109": {
+        "original_name": "Tennis",
+        "category": "Interests",
+        "priority": 12,
+        "priority_vr": 12,
+        "status": true
+    },
+    "136": {
+        "original_name": "Snorkeling",
+        "category": "Interests",
+        "priority": 22,
+        "priority_vr": 16,
+        "status": true
+    },
+    "132": {
+        "original_name": "Hiking",
+        "category": "Interests",
+        "priority": 15,
+        "priority_vr": 11,
+        "status": true
+    },
+    "152": {
+        "original_name": "Jacuzzi",
+        "category": "Interests",
+        "priority": 16,
+        "priority_vr": 13,
+        "status": false
+    },
+    "64": {
+        "original_name": "Jacuzzi",
+        "category": "Interests",
+        "priority": 16,
+        "priority_vr": 13,
+        "status": false
+    },
+    "110": {
+        "original_name": "Squash",
+        "category": "Interests",
+        "priority": 17,
+        "priority_vr": 17,
+        "status": true
+    },
+    "129": {
+        "original_name": "Casino",
+        "category": "Entertainment",
+        "priority": 18,
+        "priority_vr": 24,
+        "status": true
+    },
+    "451": {
+        "original_name": "Bicycle rental",
+        "category": "Interests",
+        "priority": 19,
+        "priority_vr": 18,
+        "status": true
+    },
+    "115": {
+        "original_name": "Sauna",
+        "category": "Interests",
+        "priority": 20,
+        "priority_vr": 19,
+        "status": false
+    },
+    "150": {
+        "original_name": "Sauna",
+        "category": "Interests",
+        "priority": 20,
+        "priority_vr": 19,
+        "status": false
+    },
+    "373": {
+        "original_name": "Sauna",
+        "category": "Interests",
+        "priority": 20,
+        "priority_vr": 19,
+        "status": false
+    },
+    "488": {
+        "original_name": "Sauna",
+        "category": "Interests",
+        "priority": 20,
+        "priority_vr": 19,
+        "status": false
+    },
+    "116": {
+        "original_name": "Sunbathing area",
+        "category": "Interests",
+        "priority": 21,
+        "priority_vr": 22,
+        "status": true
+    },
+    "423": {
+        "original_name": "Water sports",
+        "category": "Interests",
+        "priority": 13,
+        "priority_vr": 15,
+        "status": true
+    },
+    "486": {
+        "original_name": "Swimming pool",
+        "category": "Interests",
+        "priority": 25,
+        "priority_vr": 5,
+        "status": true
+    },
+    "107": {
+        "original_name": "Swimming pool",
+        "category": "Interests",
+        "priority": 25,
+        "priority_vr": 5,
+        "status": true
+    },
+    "117": {
+        "original_name": "Swimming pool",
+        "category": "Interests",
+        "priority": 25,
+        "priority_vr": 5,
+        "status": true
+    },
+    "66": {
+        "original_name": "Swimming pool",
+        "category": "Interests",
+        "priority": 25,
+        "priority_vr": 5,
+        "status": true
+    },
+    "91": {
+        "original_name": "Swimming pool",
+        "category": "Interests",
+        "priority": 25,
+        "priority_vr": 5,
+        "status": true
+    },
+    "364": {
+        "original_name": "Swimming pool",
+        "category": "Interests",
+        "priority": 25,
+        "priority_vr": 5,
+        "status": true
+    },
+    "472": {
+        "original_name": "Swimming pool",
+        "category": "Interests",
+        "priority": 25,
+        "priority_vr": 5,
+        "status": true
+    },
+    "101": {
+        "original_name": "BBQ grill",
+        "category": "Interests",
+        "priority": 26,
+        "priority_vr": 20,
+        "status": false
+     },
+    "122": {
+        "original_name": "BBQ grill",
+        "category": "Interests",
+        "priority": 26,
+        "priority_vr": 20,
+        "status": false
+    },
+    "108": {
+        "original_name": "Bowling",
+        "category": "Interests",
+        "priority": 26,
+        "priority_vr": 26,
+        "status": true
+    },
+    "130": {
+        "original_name": "Fishing",
+        "category": "Interests",
+        "priority": 27,
+        "priority_vr": 27,
+        "status": true
+    },
+    "135": {
+        "original_name": "Skiing",
+        "category": "Interests",
+        "priority": 28,
+        "priority_vr": 28,
+        "status": true
+    },
+    "490": {
+        "original_name": "Spa",
+        "category": "Interests",
+        "priority": 29,
+        "priority_vr": 29,
+        "status": true
+    },
+    "121": {
+        "original_name": "Spa",
+        "category": "Interests",
+        "priority": 30,
+        "priority_vr": 30,
+        "status": true
+    },
+    "443": {
+        "original_name": "Kids club",
+        "category": "Entertainment",
+        "priority": 31,
+        "priority_vr": 31,
+        "status": true
+    },
+    "134": {
+        "original_name": "Library",
+        "category": "Entertainment",
+        "priority": 32,
+        "priority_vr": 32,
+        "status": true
+    },
+    "70": {
+        "original_name": "Gym",
+        "category": "Interests",
+        "priority": 33,
+        "priority_vr": 33,
+        "status": true
+    },
+    "113": {
+        "original_name": "Gym",
+        "category": "Interests",
+        "priority": 34,
+        "priority_vr": 34,
+        "status": true
+    },
+    "493": {
+        "original_name": "Gym",
+        "category": "Interests",
+        "priority": 35,
+        "priority_vr": 35,
+        "status": true
+    },
+    "118": {
+        "original_name": "Nightclub",
+        "category": "Entertainment",
+        "priority": 36,
+        "priority_vr": 36,
+        "status": true
+    },
+    "216": {
+        "original_name": "On-site bar",
+        "category": "Food & beverage",
+        "priority": 37,
+        "priority_vr": 37,
+        "status": true
+    },
+    "228": {
+        "original_name": "On-site bar",
+        "category": "Food & beverage",
+        "priority": 38,
+        "priority_vr": 38,
+        "status": true
+    },
+    "492": {
+        "original_name": "On-site bar",
+        "category": "Food & beverage",
+        "priority": 39,
+        "priority_vr": 39,
+        "status": true
+    },
+    "213": {
+        "original_name": "On-site restaurant",
+        "category": "Food & beverage",
+        "priority": 40,
+        "priority_vr": 40,
+        "status": true
+    },
+    "214": {
+        "original_name": "On-site restaurant",
+        "category": "Food & beverage",
+        "priority": 41,
+        "priority_vr": 41,
+        "status": true
+    },
+    "221": {
+        "original_name": "On-site restaurant",
+        "category": "Food & beverage",
+        "priority": 44,
+        "priority_vr": 44,
+        "status": true
+    }
+}

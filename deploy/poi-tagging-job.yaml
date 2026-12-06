@@ -1,0 +1,42 @@
+---
+# One-shot Kubernetes Job: tag listings with nearby points of interest
+#
+# Credentials come from the cluster secret store, never from the image.
+# Replace <registry> and <image-tag> before applying.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: poi-tagging
+  namespace: data-platform
+spec:
+  completions: 1
+  parallelism: 1
+  backoffLimit: 1
+  template:
+    metadata:
+      name: poi-tagging
+    spec:
+      restartPolicy: Never
+      serviceAccountName: data-platform-service-account
+      containers:
+        - name: poi-tagging
+          image: "<registry>/scripts:<image-tag>"
+          imagePullPolicy: Always
+          command: ["python", "src/poi_tagging/tag_properties_with_pois.py"]
+          env:
+            - name: MYSQL_URI
+              valueFrom:
+                secretKeyRef:
+                  name: data-platform-mysql
+                  key: MYSQL_URI
+            - name: MONGO_URI
+              valueFrom:
+                secretKeyRef:
+                  name: data-platform-mongo
+                  key: MONGO_URI
+          resources:
+            requests:
+              cpu: "1"
+              memory: 2Gi
+            limits:
+              memory: 4Gi

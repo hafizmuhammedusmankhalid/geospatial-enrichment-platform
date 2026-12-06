@@ -1,0 +1,862 @@
+{
+   "97": {
+      "id": 97,
+      "name": "Ski access",
+      "original_name": "Ski access",
+      "category": "Facilities",
+      "priority": 1
+   },
+   "431": {
+      "id": 431,
+      "name": "Pets allowed",
+      "original_name": "Pets allowed",
+      "category": "Facilities",
+      "priority": 2
+   },
+   "432": {
+      "id": 432,
+      "name": "Pets allowed",
+      "original_name": "Pets allowed (free)",
+      "category": "Facilities",
+      "priority": 2
+   },
+   "433": {
+      "id": 433,
+      "name": "Pets allowed",
+      "original_name": "Pets allowed (surcharge)",
+      "category": "Facilities",
+      "priority": 2
+   },
+   "494": {
+      "id": 494,
+      "name": "Pets allowed",
+      "original_name": "Pets allowed",
+      "category": "Facilities",
+      "priority": 2
+   },
+   "84": {
+      "id": 84,
+      "name": "Pets allowed",
+      "original_name": "Pets allowed",
+      "category": "Facilities",
+      "priority": 2
+   },
+   "127": {
+      "id": 127,
+      "name": "Private beach",
+      "original_name": "Private beach",
+      "category": "Facilities",
+      "priority": 3
+   },
+   "82": {
+      "id": 82,
+      "name": "Family trip",
+      "original_name": "Family trip",
+      "category": "Facilities",
+      "priority": 4
+   },
+   "152": {
+      "id": 152,
+      "name": "Jacuzzi",
+      "original_name": "Jacuzzi",
+      "category": "Room amenities",
+      "priority": 5
+   },
+   "64": {
+      "id": 64,
+      "name": "Jacuzzi",
+      "original_name": "Hot tub",
+      "category": "Room amenities",
+      "priority": 5
+   },
+   "115": {
+      "id": 115,
+      "name": "Sauna",
+      "original_name": "Sauna",
+      "category": "Facilities",
+      "priority": 6
+   },
+   "150": {
+      "id": 150,
+      "name": "Sauna",
+      "original_name": "Sauna",
+      "category": "Facilities",
+      "priority": 6
+   },
+   "373": {
+      "id": 373,
+      "name": "Sauna",
+      "original_name": "Sauna",
+      "category": "Facilities",
+      "priority": 6
+   },
+   "488": {
+      "id": 488,
+      "name": "Sauna",
+      "original_name": "Sauna",
+      "category": "Facilities",
+      "priority": 6
+   },
+   "69": {
+      "id": 69,
+      "name": "Free parking",
+      "original_name": "Free parking",
+      "category": "Facilities",
+      "priority": 7
+   },
+   "224": {
+      "id": 224,
+      "name": "Free parking",
+      "original_name": "Free parking",
+      "category": "Facilities",
+      "priority": 7
+   },
+   "217": {
+      "id": 217,
+      "name": "Parking available",
+      "original_name": "parking",
+      "category": "Facilities",
+      "priority": 7
+   },
+   "491": {
+      "id": 491,
+      "name": "Parking available",
+      "original_name": "parking",
+      "category": "Facilities",
+      "priority": 7
+   },
+   "225": {
+      "id": 225,
+      "name": "Parking available",
+      "original_name": "Charged parking",
+      "category": "Facilities",
+      "priority": 7
+   },
+   "194": {
+      "id": 194,
+      "name": "Wifi",
+      "original_name": "High speed internet",
+      "category": "Room amenities",
+      "priority": 3
+   },
+   "395": {
+      "id": 395,
+      "name": "Wifi",
+      "original_name": "High-speed internet",
+      "category": "Room amenities",
+      "priority": 8
+   },
+   "235": {
+      "id": 235,
+      "name": "Wifi",
+      "original_name": "Free wi-fi in designated areas",
+      "category": "Room amenities",
+      "priority": 8
+   },
+   "401": {
+      "id": 401,
+      "name": "Wifi",
+      "original_name": "Free in-room wi-fi",
+      "category": "Room amenities",
+      "priority": 8
+   },
+   "226": {
+      "id": 226,
+      "name": "Wifi",
+      "original_name": "Wi-fi in designated areas",
+      "category": "Room amenities",
+      "priority": 8
+   },
+   "399": {
+      "id": 399,
+      "name": "Wifi",
+      "original_name": "In-room wi-fi",
+      "category": "Room amenities",
+      "priority": 8
+   },
+   "485": {
+      "id": 485,
+      "name": "Wifi",
+      "original_name": "Wi-fi",
+      "category": "Room amenities",
+      "priority": 8
+   },
+   "1": {
+      "id": 1,
+      "name": "Wifi",
+      "original_name": "Wireless internet",
+      "category": "Room amenities",
+      "priority": 8
+   },
+   "45": {
+      "id": 45,
+      "name": "Wifi",
+      "original_name": "Internet",
+      "category": "Room amenities",
+      "priority": 8
+   },
+   "203": {
+      "id": 203,
+      "name": "Kitchen",
+      "original_name": "Kitchen",
+      "category": "Room amenities",
+      "priority": 9
+   },
+   "334": {
+      "id": 334,
+      "name": "Kitchen",
+      "original_name": "Kitchen",
+      "category": "Room amenities",
+      "priority": 9
+   },
+   "3": {
+      "id": 3,
+      "name": "Kitchen",
+      "original_name": "Kitchen",
+      "category": "Room amenities",
+      "priority": 9
+   },
+   "276": {
+      "id": 276,
+      "name": "Balcony or terrace",
+      "original_name": "Balcony",
+      "category": "Room amenities",
+      "priority": 10
+   },
+   "383": {
+      "id": 383,
+      "name": "Balcony or terrace",
+      "original_name": "Balcony",
+      "category": "Room amenities",
+      "priority": 10
+   },
+   "98": {
+      "id": 98,
+      "name": "Balcony or terrace",
+      "original_name": "Patio or balcony",
+      "category": "Room amenities",
+      "priority": 10
+   },
+   "286": {
+      "id": 286,
+      "name": "Balcony or terrace",
+      "original_name": "Terrace",
+      "category": "Room amenities",
+      "priority": 10
+   },
+   "346": {
+      "id": 346,
+      "name": "Balcony or terrace",
+      "original_name": "Terrace",
+      "category": "Room amenities",
+      "priority": 10
+   },
+   "421": {
+      "id": 421,
+      "name": "Airport pickup service",
+      "original_name": "Airport shuttle",
+      "category": "Facilities",
+      "priority": 11
+   },
+   "427": {
+      "id": 427,
+      "name": "Airport pickup service",
+      "original_name": "Airport pickup service",
+      "category": "Facilities",
+      "priority": 11
+   },
+   "428": {
+      "id": 428,
+      "name": "Airport pickup service",
+      "original_name": "Free airport shuttle",
+      "category": "Facilities",
+      "priority": 11
+   },
+   "461": {
+      "id": 461,
+      "name": "Airport pickup service",
+      "original_name": "Pickup service",
+      "category": "Facilities",
+      "priority": 11
+   },
+   "440": {
+      "id": 440,
+      "name": "Airport pickup service",
+      "original_name": "Shuttle service",
+      "category": "Facilities",
+      "priority": 11
+   },
+   "101": {
+      "id": 101,
+      "name": "BBQ grill",
+      "original_name": "BBQ grill",
+      "category": "Facilities",
+      "priority": 12
+   },
+   "122": {
+      "id": 122,
+      "name": "BBQ grill",
+      "original_name": "Barbecue",
+      "category": "Facilities",
+      "priority": 12
+   },
+   "279": {
+      "id": 279,
+      "name": "Scenic view",
+      "original_name": "Lake view",
+      "category": "Room amenities",
+      "priority": 13
+   },
+   "281": {
+      "id": 281,
+      "name": "Scenic view",
+      "original_name": "Mountain view",
+      "category": "Room amenities",
+      "priority": 13
+   },
+   "283": {"id": 283,
+      "name": "Scenic view",
+      "original_name": "River view",
+      "category": "Room amenities",
+      "priority": 13
+   },
+   "284": {
+      "id": 284,
+      "name": "Scenic view",
+      "original_name": "Sea view",
+      "category": "Room amenities",
+      "priority": 13
+   },
+   "377": {
+      "id": 377,
+      "name": "Scenic view",
+      "original_name": "Sea view",
+      "category": "Room amenities",
+      "priority": 13
+   },
+   "378": {
+      "id": 378,
+      "name": "Scenic View",
+      "original_name": "River View",
+      "category": "Room amenities",
+      "priority": 13
+   },
+   "379": {
+      "id": 379,
+      "name": "Scenic view",
+      "original_name": "Mountain view",
+      "category": "Room amenities",
+      "priority": 13
+   },
+   "380": {
+      "id": 380,
+      "name": "Scenic view",
+      "original_name": "Lake view",
+      "category": "Room amenities",
+      "priority": 13
+   },
+   "278": {
+      "id": 278,
+      "name": "Scenic view",
+      "original_name": "Garden view",
+      "category": "Room amenities",
+      "priority": 13
+   },
+   "86": {
+      "id": 86,
+      "name": "24-hour check-in",
+      "original_name": "24-hour check-in",
+      "category": "Facilities",
+      "priority": 14
+   },
+   "237": {
+      "id": 237,
+      "name": "Smoking allowed",
+      "original_name": "Smoking area",
+      "category": "Facilities",
+      "priority": 15
+   },
+   "54": {
+      "id": 54,
+      "name": "Smoking allowed",
+      "original_name": "Smoking allowed",
+      "category": "Facilities",
+      "priority": 15
+   },
+   "260": {
+      "id": 260,
+      "name": "Laptop-friendly",
+      "original_name": "Computer/laptop",
+      "category": "Room amenities",
+      "priority": 16
+   },
+   "90": {
+      "id": 90,
+      "name": "Laptop-friendly",
+      "original_name": "Laptop friendly",
+      "category": "Room amenities",
+      "priority": 16
+   },
+   "177": {
+      "id": 177,
+      "name": "Washing machine",
+      "original_name": "Washing machine",
+      "category": "Facilities",
+      "priority": 17
+   },
+   "343": {
+      "id": 343,
+      "name": "Washing machine",
+      "original_name": "Washing machine",
+      "category": "Facilities",
+      "priority": 17
+   },
+   "417": {
+      "id": 417,
+      "name": "Room service",
+      "original_name": "Room service",
+      "category": "Facilities",
+      "priority": 18
+   },
+   "196": {
+      "id": 196,
+      "name": "Dishwasher",
+      "original_name": "Coffee/tea pot",
+      "category": "Room amenities",
+      "priority": 19
+   },   
+   "200": {
+      "id": 200,
+      "name": "Coffee/tea machine",
+      "original_name": "Coffee machine",
+      "category": "Room amenities",
+      "priority": 19
+   }, 
+   "294": {
+      "id": 294,
+      "name": "Coffee/tea machine",
+      "original_name": "Electric kettle",
+      "category": "Room amenities",
+      "priority": 19
+   },   
+   "195": {
+      "id": 195,
+      "name": "Coffee/tea machine",
+      "original_name": "Electric kettle",
+      "category": "Room amenities",
+      "priority": 19
+   },  
+   "295": {
+      "id": 295,
+      "name": "Coffee/tea machine",
+      "original_name": "Coffee/tea pot",
+      "category": "Room amenities",
+      "priority": 19
+   }, 
+   "328": {
+      "id": 328,
+      "name": "Coffee/tea machine",
+      "original_name": "Coffee machine",
+      "category": "Room amenities",
+      "priority": 19
+   },
+   "259": {
+      "id": 259,
+      "name": "Television",
+      "original_name": "Cable channels",
+      "category": "Room amenities",
+      "priority": 20
+   },
+   "263": {
+      "id": 263,
+      "name": "Television",
+      "original_name": "LCD TV",
+      "category": "Room amenities",
+      "priority": 20
+   },
+   "267": {
+      "id": 267,
+      "name": "Television",
+      "original_name": "Satellite channels",
+      "category": "Room amenities",
+      "priority": 20
+   },
+   "268": {
+      "id": 268,
+      "name": "Television",
+      "original_name": "3D TV",
+      "category": "Room amenities",
+      "priority": 20
+   },
+   "269": {
+      "id": 269,
+      "name": "Television",
+      "original_name": "TV",
+      "category": "Room amenities",
+      "priority": 20
+   },
+   "316": {
+      "id": 316,
+      "name": "Television",
+      "original_name": "Cable channels",
+      "category": "Room amenities",
+      "priority": 20
+   },
+   "317": {
+      "id": 317,
+      "name": "Television",
+      "original_name": "Satellite channels",
+      "category": "Room amenities",
+      "priority": 20
+   },
+   "318": {
+      "id": 318,
+      "name": "Television",
+      "original_name": "LCD TV",
+      "category": "Room amenities",
+      "priority": 20
+   },
+   "319": {
+      "id": 319,
+      "name": "Television",
+      "original_name": "TV",
+      "category": "Room amenities",
+      "priority": 20
+   },
+   "387": {
+      "id": 387,
+      "name": "Television",
+      "original_name": "Bathroom TV",
+      "category": "Room amenities",
+      "priority": 20
+   },
+   "321": {
+      "id": 321,
+      "name": "Television",
+      "original_name": "3D TV",
+      "category": "Room amenities",
+      "priority": 20
+   },
+   "265": {
+      "id": 265,
+      "name": "Television",
+      "original_name": "Pay TV (on demand)",
+      "category": "Room amenities",
+      "priority": 20
+   },
+   "153": {
+      "id": 153,
+      "name": "Television",
+      "original_name": "Bathroom TV",
+      "category": "Room amenities",
+      "priority": 20
+   },
+   "36": {
+      "id": 36,
+      "name": "Television",
+      "original_name": "TV",
+      "category": "Room amenities",
+      "priority": 20
+   },
+   "42": {
+      "id": 42,
+      "name": "Television",
+      "original_name": "Cable TV",
+      "category": "Room amenities",
+      "priority": 20
+   },
+   "163": {
+      "id": 163,
+      "name": "Air conditioning",
+      "original_name": "Air conditioning",
+      "category": "Room amenities",
+      "priority": 21
+   },
+   "164": {
+      "id": 164,
+      "name": "Air conditioning",
+      "original_name": "Split air conditioning",
+      "category": "Room amenities",
+      "priority": 21
+   },
+   "231": {
+      "id": 231,
+      "name": "Air conditioning",
+      "original_name": "Air conditioning",
+      "category": "Room amenities",
+      "priority": 21
+   },
+   "232": {
+      "id": 232,
+      "name": "Air conditioning",
+      "original_name": "central air conditioning",
+      "category": "Room amenities",
+      "priority": 21
+   },
+   "233": {
+      "id": 233,
+      "name": "Air conditioning",
+      "original_name": "Split air conditioning",
+      "category": "Room amenities",
+      "priority": 21
+   },
+   "308": {
+      "id": 308,
+      "name": "Air conditioning",
+      "original_name": "Air conditioning",
+      "category": "Room amenities",
+      "priority": 21
+   },
+   "309": {
+      "id": 309,
+      "name": "Air conditioning",
+      "original_name": "Split air conditioning",
+      "category": "Room amenities",
+      "priority": 21
+   },
+   "43": {
+      "id": 43,
+      "name": "Air conditioning",
+      "original_name": "Air conditioning",
+      "category": "Room amenities",
+      "priority": 21
+   },
+   "55": {
+      "id": 55,
+      "name": "Wheelchair accessible",
+      "original_name": "Wheelchair accessible",
+      "category": "Facilities",
+      "priority": 22
+   },
+   "173": {
+      "id": 173,
+      "name": "Fireplace",
+      "original_name": "Fireplace",
+      "category": "Room amenities",
+      "priority": 24
+   },
+   "332": {
+      "id": 332,
+      "name": "Fireplace",
+      "original_name": "Fireplace",
+      "category": "Room amenities",
+      "priority": 24
+   },
+   "72": {
+      "id": 72,
+      "name": "Fireplace",
+      "original_name": "Indoor fireplace",
+      "category": "Room amenities",
+      "priority": 24
+   },
+   "174": {
+      "id": 174,
+      "name": "Heating",
+      "original_name": "Heating",
+      "category": "Room amenities",
+      "priority": 25
+   },
+   "238": {
+      "id": 238,
+      "name": "Heating",
+      "original_name": "Heating",
+      "category": "Room amenities",
+      "priority": 25
+   },
+   "347": {
+      "id": 347,
+      "name": "Heating",
+      "original_name": "Heating",
+      "category": "Room amenities",
+      "priority": 25
+   },
+   "44": {
+      "id": 44,
+      "name": "Heating",
+      "original_name": "Heating",
+      "category": "Room amenities",
+      "priority": 25
+   },
+   "307": {
+      "id": 307,
+      "name": "In-room safe",
+      "original_name": "In-room safe",
+      "category": "Room amenities",
+      "priority": 26
+   },
+   "168": {
+      "id": 307,
+      "name": "In-room safe",
+      "original_name": "In-room safty",
+      "category": "Room amenities",
+      "priority": 26
+   },
+   "320": {
+      "id": 320,
+      "name": "Game console",
+      "original_name": "Game console",
+      "category": "Room amenities",
+      "priority": 27
+   },
+   "100": {
+      "id": 100,
+      "name": "Game console",
+      "original_name": "Game console",
+      "category": "Room amenities",
+      "priority": 27
+   },
+   "264": {
+      "id": 264,
+      "name": "Game console",
+      "original_name": "Game consoles",
+      "category": "Room amenities",
+      "priority": 27
+   },
+   "412": {
+      "id": 412,
+      "name": "Meeting rooms",
+      "original_name": "Meeting rooms",
+      "category": "Facilities",
+      "priority": 28
+   },
+   "413": {
+      "id": 413,
+      "name": "Business center",
+      "original_name": "Business center",
+      "category": "Facilities",
+      "priority": 29
+   },
+   "248": {
+      "id": 248,
+      "name": "Executive lounge",
+      "original_name": "Executive lounge",
+      "category": "Facilities",
+      "priority": 30
+   },
+   "368": {
+      "id": 368,
+      "name": "Executive lounge",
+      "original_name": "Executive lounge",
+      "category": "Facilities",
+      "priority": 30
+   },
+   "475": {
+      "id": 475,
+      "name": "Executive lounge",
+      "original_name": "Executive lounge",
+      "category": "Facilities",
+      "priority": 30
+   },
+   "236": {
+      "id": 236,
+      "name": "Non-smoking hotel",
+      "original_name": "Non-smoking hotel",
+      "category": "Facilities",
+      "priority": 31
+   },
+   "487": {
+      "id": 487,
+      "name": "Non-smoking hotel",
+      "original_name": "Non-smoking room",
+      "category": "Facilities",
+      "priority": 31
+   },
+   "246": {
+      "id": 246,
+      "name": "Non-smoking hotel",
+      "original_name": "Non-smoking floor",
+      "category": "Facilities",
+      "priority": 31
+   },
+   "358": {
+      "id": 358,
+      "name": "Long bed",
+      "original_name": "Long beds (over 2 m/6 ft 6 in)",
+      "category": "Room amenities",
+      "priority": 32
+   },
+   "171": {
+      "id": 171,
+      "name": "Long bed",
+      "original_name": "Bed (over 200 cm length)",
+      "category": "Room amenities",
+      "priority": 32
+   },
+   "429": {
+      "id": 429,
+      "name": "Babysitting",
+      "original_name": "Babysitting",
+      "category": "Facilities",
+      "priority": 33
+   },
+   "443": {
+      "id": 443,
+      "name": "Kids club",
+      "original_name": "Kids club",
+      "category": "Facilities",
+      "priority": 34
+   },
+   "416": {
+      "id": 416,
+      "name": "Laundry service",
+      "original_name": "Laundry service",
+      "category": "Facilities",
+      "priority": 35
+   },
+   "460": {
+      "id": 460,
+      "name": "Laundry service",
+      "original_name": "Laundry service (off-site)",
+      "category": "Facilities",
+      "priority": 35
+   },
+   "80": {
+      "id": 80,
+      "name": "Carbon monoxide detector",
+      "original_name": "Carbon monoxide detector",
+      "category": "Facilities",
+      "priority": 36
+   },
+   "111": {
+      "id": 111,
+      "name": "Golf course",
+      "original_name": "Golf course",
+      "category": "Facilities",
+      "priority": 37
+   },
+   "123": {
+   "id": 123,
+   "name": "Diving",
+   "original_name": "Diving",
+   "category": "Facilities",
+   "priority": 38
+   },
+   "451": {
+      "id": 451,
+      "name": "Bicycle rental",
+      "original_name": "Bicycle rental",
+      "category": "Facilities",
+      "priority": 39
+   },
+   "132": {
+   "id": 132,
+   "name": "Hiking",
+   "original_name": "Hiking",
+   "category": "Facilities",
+   "priority": 40
+   },
+   "339": {
+    "id": 339,
+    "name": "Private entrance",
+    "original_name": "Private entrance",
+    "category": "Facilities",
+    "priority": 41
+   },
+   "478": {
+   "id": 478,
+   "name": "Private entrance",
+   "original_name": "Private entrance",
+   "category": "Facilities",
+   "priority": 41
+   }
+}
